@@ -16,7 +16,7 @@
     "@types/node": "^22.11.18",
     "dotenv": "^16.5.0",
     "eslint": "^9.26.0",
-    "eslint-config-love": "^119.0.0",
+    "eslint-config-love": "^120.0.0",
     "prettier": "^3.5.3",
     "typescript": "^5.7.2"
   },
