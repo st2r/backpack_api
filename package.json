@@ -22,6 +22,6 @@
   },
   "dependencies": {
     "@noble/ed25519": "jsr:^2.2.3",
-    "@scure/base": "jsr:^1.2.5"
+    "@scure/base": "jsr:^2.2.0"
   }
 }

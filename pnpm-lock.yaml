@@ -12,8 +12,8 @@ importers:
         specifier: jsr:^2.2.3
         version: '@jsr/noble__ed25519@2.2.3'
       '@scure/base':
-        specifier: jsr:^1.2.5
-        version: '@jsr/scure__base@1.2.5'
+        specifier: jsr:^2.2.0
+        version: '@jsr/scure__base@2.2.0'
     devDependencies:
       '@types/deno':
         specifier: ^2.3.0
@@ -100,8 +100,8 @@ packages:
   '@jsr/noble__ed25519@2.2.3':
     resolution: {integrity: sha512-sgOGDc5XkHdE9h29uXTa7xwW5JfPBBOnVe+GdNsr6hkVxBck7b3U9xB4u4WDYR0gCXJ0FVLDG2HNT2G7ftaC9g==, tarball: https://npm.jsr.io/~/11/@jsr/noble__ed25519/2.2.3.tgz}
 
-  '@jsr/scure__base@1.2.5':
-    resolution: {integrity: sha512-ino21k5s2kamz+uhAL/N3iI5vJ7x3zTtrzhM52iXBth41KxkFSIDiOlQNbMj4/jTih27jmS6Mi4Xke5vKTdNIA==, tarball: https://npm.jsr.io/~/11/@jsr/scure__base/1.2.5.tgz}
+  '@jsr/scure__base@2.2.0':
+    resolution: {integrity: sha512-vbtLeulZF8AIk2O6AybUsGZLhHHGDxmX4pZnsvzjz0e52KDT7je3X6svQRvJFr9DrxUzcSXVYtIBDnow/1JBRw==, tarball: https://npm.jsr.io/~/11/@jsr/scure__base/2.2.0.tgz}
 
   '@modelcontextprotocol/sdk@1.11.0':
     resolution: {integrity: sha512-k/1pb70eD638anoi0e8wUGAlbMJXyvdV4p62Ko+EZ7eBe1xMx8Uhak1R5DgfoofsK5IBBnRwsYGTaLZl+6/+RQ==}
@@ -1334,7 +1334,7 @@ snapshots:
 
   '@jsr/noble__ed25519@2.2.3': {}
 
-  '@jsr/scure__base@1.2.5': {}
+  '@jsr/scure__base@2.2.0': {}
 
   '@modelcontextprotocol/sdk@1.11.0':
     dependencies:
